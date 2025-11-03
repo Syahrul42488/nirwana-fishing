@@ -1,0 +1,322 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    color: white;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'poppins',sans-serif;
+    background-color: blue;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 7%;
+    background-color: rgb(0, 255, 255);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+.navbar .navbar-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-style: italic;
+}
+.navbar .navbar-logo span {
+    color: blue;
+}
+.navbar .navbar-nav a{
+    display: inline-block;
+    font-size: 1.1rem;
+    margin: 0 1rem;
+}
+.navbar .navbar-nav a:hover {
+    color: blue;
+}
+.navbar .navbar-nav a::after{
+    content: '';
+    display: block;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid blue;
+    transform: scaleX(0);
+    transition: 0.2s linear;
+}
+.navbar .navbar-nav a:hover::after{
+    transform: scaleX(1);
+}
+.navbar .navbar-extra a {
+    margin: 0 0.5rem;
+}
+.navbar .navbar-extra a i:hover {
+    color: blue;
+}
+#hamburger-menu {
+    display: none;
+}
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url(../image/gambar3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.hero .content {
+    text-align: center;
+    padding: 1.4rem 7%;
+    width: 100%;
+}
+.hero .content h1 {
+    font-size: 3.2rem;
+    text-shadow: 5px 5px 1px black ;
+}
+.hero .content p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    font-weight: 400;
+    text-shadow: 1px 1px 1px black ;
+}
+.hero .content .cta {
+    margin-top: 1rem;
+    display: inline-block;
+    padding: 1rem 3rem;
+    background-color: blue;
+    border-radius: 0.5rem;
+    box-shadow: 2px 2px 3px black;
+}
+/* About Us */
+.about,
+.menu,
+.contact {
+    padding: 6rem 7% 1.4rem;
+}
+.about h2,
+.menu h2,
+.contact h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+.about .row {
+    display: flex;
+}
+.about .row .about-img {
+   flex: 1 1 45rem; 
+}
+.about .row .about-img img {
+    width: 100%;
+}
+.about .row .content {
+    flex: 1 1 35rem;
+    padding: 0 1rem;
+}
+.about .row .content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+.about .row .content p {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    font-weight: 100;
+    line-height: 1.6rem;
+}
+.menu h2,
+.conatct h2 {
+    margin-bottom: 1rem;
+}
+.menu p,
+.contact p {
+    text-align: center;
+    max-width: 30rem;
+    margin: auto;
+    font-size: 1rem;
+    font-weight: 100;
+    line-height: 1.2rem;
+}
+.menu .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5rem;
+    justify-content: center;
+}
+.menu .row .menu-card {
+    text-align: center;
+    padding-bottom: 4rem;
+}
+.menu .row .menu-card img {
+    border-radius: 50%;
+    width: 70%;
+}
+.menu .row .menu-card .menu-card-tittle {
+    margin: 1rem 0 0.5rem;
+}
+/* Contact Section */
+.contact .row {
+    display: flex;
+    margin-top: 2rem;
+    background-color: white;
+    border-radius: 2rem;
+}
+.contact .row .map {
+    flex: 1 1 45rem;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+}
+.contact .row form {
+    flex: 1 1 45rem;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+.contact .row form .input-group {
+    display: flex;
+    background-color: blue;
+    margin-top: 2rem;
+    align-items: center;
+    border: 1px solid black;
+    padding-left: 2rem;
+}
+.contact .row form .input-group input {
+    width: 100%;
+    padding: 2rem;
+    background: none;
+    font-size: 1.4rem;
+    color: white;
+}
+.contact .row form .input-group input::placeholder {
+    color: white;
+}
+.contact .row form button {
+    display: inline-block;
+    width: 100%;
+    background-color: blue;
+    margin-top: 2rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    font-size: 1.4rem;
+    color: white;
+    cursor: pointer;
+}
+.contact .row form button:hover {
+    background-color: aqua;
+}
+/* Footer */
+footer {
+    background-color: aqua;
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1rem 0;
+    padding-bottom: 3rem;
+}
+footer .social {
+    padding: 1rem 0;
+}
+footer .social a {
+    margin: 1rem;
+}
+footer .social a i:hover {
+    color: blue;
+}
+footer .links {
+    margin-bottom: 1.4rem;
+}
+footer .links a {
+    padding: 0.5rem 1rem;
+}
+footer .links a:hover {
+    color: blue;
+}
+footer .credit {
+    font-size: 0.8rem;
+}
+footer .credit p a {
+    color: blue;
+    font-weight: 700;
+}
+/* Media Queries */
+
+/* Laptop */
+@media (max-width: 1366px){
+    html{
+        font-size: 90%;
+    }
+
+}
+
+
+/* Tablet */
+@media (max-width: 758px){
+    html{
+        font-size: 85%;
+    }
+    #hamburger-menu {
+        display: inline-block;
+    }
+    .navbar .navbar-nav{
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        background-color: rgba(0, 255, 255,0.9);
+        width: 45%;
+        height: 100vh;
+        transition: 0.4s ;
+    }
+    .navbar .navbar-nav.active {
+        right: 0;
+    }
+    .navbar .navbar-nav a {
+        display: block;
+        margin: 1.5rem;
+        padding: 0.5rem;
+    }
+    .navbar .navbar-nav a::after {
+        transform-origin: 0 0;
+    }
+    .navbar .navbar-nav a:hover::after {
+        transform: scaleX(.3);
+    }
+    .about .row {
+        flex-wrap: wrap;
+    }
+    .about .row .about-img img {
+        height: 24rem;
+        object-fit: cover;
+        object-position: center;
+    }
+    .about .row .content {
+        padding: 0;
+    }
+    .about .row .content h3 {
+        margin-top: 1rem;
+        font-size: 2rem;
+    }
+    .about .row .content p {
+        font-size: 1.4rem;
+    }
+    .contact .row {
+        flex-wrap: wrap;
+    }
+    .contact .row .map {
+        height: 30rem;
+    }
+    .contact .row form {
+        padding-top: 1rem;
+    }
+}
+/* Mobile Phone */
+@media (max-width: 576px){
+    html{
+        font-size: 80%;
+    }
+}
